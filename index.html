@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankara Tadilat | Höke Dekorasyon - Anahtar Teslim Tadilat, Sıva, Boya, Elektrik ve Tesisat</title>
+    <!-- SEO Meta Etiketleri -->
+    <meta name="description" content="Ankara'da anahtar teslim tadilat, sıva, boya, elektrik ve sıhhi tesisat hizmetlerinde en iyi fiyat ve kalite garantisi. Kurumsal ve bireysel projelerde uzman Höke Dekorasyon. Ücretsiz keşif ve teklif alın!">
+    <meta name="keywords" content="Ankara tadilat, tadilat firması, anahtar teslim tadilat, sıva, boya, elektrik tesisatı, sıhhi tesisat, en iyi tadilat, uygun fiyat tadilat, dekorasyon, ofis tadilatı, ev tadilatı, banyo tadilatı, mutfak tadilatı, profesyonel tadilat, güvenilir tadilat, Höke Dekorasyon, Ankara dekorasyon, iç mimarlık, yenileme, anahtar teslim, kaliteli işçilik, müşteri memnuniyeti, ücretsiz keşif, hızlı tadilat, garantili tadilat, kurumsal tadilat, monolit tasarım">
+    <meta name="author" content="Höke Dekorasyon">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Turkish">
+    <link rel="canonical" href="https://www.hokedekorasyon.com/">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ankara Tadilat | Höke Dekorasyon - Anahtar Teslim Tadilat, Sıva, Boya, Elektrik ve Tesisat">
+    <meta property="og:description" content="Ankara'da anahtar teslim tadilat, sıva, boya, elektrik ve sıhhi tesisat hizmetlerinde en iyi fiyat ve kalite garantisi. Kurumsal ve bireysel projelerde uzman Höke Dekorasyon. Ücretsiz keşif ve teklif alın!">
+    <meta property="og:url" content="https://www.hokedekorasyon.com/">
+    <meta property="og:site_name" content="Höke Dekorasyon">
+    <meta property="og:locale" content="tr_TR">
+    <!-- <meta property="og:image" content="https://www.hokedekorasyon.com/og-image.jpg"> -->
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ankara Tadilat | Höke Dekorasyon - Anahtar Teslim Tadilat, Sıva, Boya, Elektrik ve Tesisat">
+    <meta name="twitter:description" content="Ankara'da anahtar teslim tadilat, sıva, boya, elektrik ve sıhhi tesisat hizmetlerinde en iyi fiyat ve kalite garantisi. Kurumsal ve bireysel projelerde uzman Höke Dekorasyon. Ücretsiz keşif ve teklif alın!">
+    <!-- <meta name="twitter:image" content="https://www.hokedekorasyon.com/twitter-image.jpg"> -->
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Höke Dekorasyon",
+      "image": "https://www.hokedekorasyon.com/logo.png",
+      "url": "https://www.hokedekorasyon.com/",
+      "telephone": "+905335751220",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ankara",
+        "addressCountry": "TR"
+      },
+      "description": "Ankara'da anahtar teslim tadilat, sıva, boya, elektrik ve sıhhi tesisat hizmetlerinde en iyi fiyat ve kalite garantisi. Kurumsal ve bireysel projelerde uzman Höke Dekorasyon.",
+      "areaServed": "Ankara",
+      "priceRange": "$$",
+      "openingHours": "Mo,Tu,We,Th,Fr,Sa 09:00-19:00",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+905335751220",
+        "contactType": "customer service",
+        "areaServed": "TR"
+      }
+    }
+    </script>
+
+    <!-- Tailwind CSS Yüklemesi -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'matte-black': '#0a0a0a',   // Ana arka plan rengi
+                        'accent-gold': '#ffc700',   // Vurgu rengi: Altın/Turuncu
+                        'text-light': '#ffffff',    // Ana metin rengi
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold-soft': '0 0 30px rgba(255, 199, 0, 0.5)',
+                        'gold-deep': '0 5px 25px rgba(255, 199, 0, 0.6)',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        // Altın vurgu butonları için hafif parlama animasyonu
+                        goldPulse: {
+                            '0%, 100%': { boxShadow: '0 0 10px rgba(255, 199, 0, 0.4)' },
+                            '50%': { boxShadow: '0 0 20px rgba(255, 199, 0, 0.7)' },
+                        },
+                        // Yeni: Servis kartları için çok hafif parlama animasyonu
+                        cardSubtleGlow: { 
+                            '0%, 100%': { boxShadow: '0 0 5px rgba(255, 199, 0, 0.1)' },
+                            '50%': { boxShadow: '0 0 15px rgba(255, 199, 0, 0.2)' },
+                        }
+                    },
+                    animation: {
+                        'fade-up': 'fadeInUp 1s ease-out forwards',
+                        'gold-pulse': 'goldPulse 3s infinite alternate ease-in-out', 
+                        'card-glow': 'cardSubtleGlow 6s infinite alternate ease-in-out', // Yeni animasyon tanımı
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* CRITICAL FIX: CSS Reset (Tarayıcı varsayılan boşluklarını sıfırla) */
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            height: 100%;
+        }
+
+        body {
+            /* Genel Stil ve Vücut Yapısı */
+            background-color: #0a0a0a;
+            color: #ffffff;
+            scroll-behavior: smooth; 
+            scroll-padding-top: 8rem; 
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* Yeni: Yatay kaydırma çubuğunu gizler (Daha şık bir carousel görünümü için) */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+
+        /* Hero ve Sectionlar için base ayarlar */
+        .section-base {
+            padding-top: 64px; 
+            padding-bottom: 80px;
+            display: flex;
+            align-items: center;
+            min-height: 50vh; 
+        }
+        
+        /* HERO Section için özel 100vh ayarı korundu */
+        #hero.section-base {
+            min-height: 100vh;
+        }
+
+        /* İLETİŞİM BÖLÜMÜ İÇİN ÖZEL AYAR (Alt boşluğu azaltıldı) */
+        #contact {
+            min-height: 0; 
+            padding-top: 64px; 
+            padding-bottom: 40px; 
+        }
+        
+        /* Parallax Efekti için sabit katman */
+        .parallax-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            will-change: transform; 
+        }
+        
+        /* Yorum Kartı - Minimalist ve Yüksek Kontrast */
+        .review-card {
+            background-color: #1e1e1e; 
+            border-left: 5px solid #ffc700;
+            transition: all 0.3s ease;
+            cursor: default; 
+        }
+        .review-card:hover {
+            background-color: #2a2a2a;
+            box-shadow: 0 5px 15px rgba(255, 199, 0, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* WhatsApp Butonu: Yüksek kontrast ve ciddiyet */
+        .whatsapp-btn {
+            background-color: #ffc700;
+            color: #0a0a0a;
+            font-weight: 800;
+            transition: all 0.4s cubic-bezier(0.2, 0.8, 0.4, 1);
+        }
+        .whatsapp-btn:hover {
+            background-color: #e0b000;
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255, 199, 0, 0.4);
+        }
+
+        /* Servis Kartları için cursor pointer */
+        .service-card {
+            cursor: pointer;
+        }
+
+        /* Sabit WhatsApp Butonu Stili */
+        .floating-whatsapp-btn {
+            background-color: #0a0a0a;
+            border: 2px solid #ffc700;
+            /* Pulse animasyonu */
+            animation: goldPulse 3s infinite alternate ease-in-out; 
+        }
+
+        /* YENİLENDİ: Kaydırma Butonları Stili (Transform kaldırıldı) */
+        .scroll-btn {
+            background-color: #0a0a0a;
+            border: 1px solid #ffc700;
+            color: #ffc700;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(255, 199, 0, 0.2);
+        }
+        .scroll-btn:hover {
+            /* Sadece renk ve gölge değişimi */
+            background-color: #ffc700;
+            color: #0a0a0a;
+            box-shadow: 0 0 15px rgba(255, 199, 0, 0.5);
+            /* transform: scale(1.05); Kaldırıldı */
+        }
+
+        #__footer-fix {
+            display: none;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+    <!-- Mobil Navbar (Sadece küçük ekranlarda görünür) -->
+    <header id="mobile-header" class="fixed top-0 left-0 w-full z-50 p-4 bg-matte-black/95 backdrop-blur-lg border-b border-accent-gold/20 flex items-center justify-between lg:hidden">
+        <!-- Logo -->
+        <a href="#hero" class="flex items-center space-x-2 text-2xl font-extrabold tracking-widest text-white hover:text-accent-gold transition duration-300">
+            <i data-lucide="ruler" class="w-6 h-6 text-accent-gold"></i>
+            <span class="text-white"><span class="text-accent-gold">HÖKE</span> DEKORASYON</span>
+        </a>
+        <!-- Hamburger Menü Butonu -->
+        <button id="mobile-menu-toggle" class="text-accent-gold focus:outline-none" aria-label="Menüyü Aç/Kapat">
+            <i data-lucide="menu" class="w-8 h-8"></i>
+        </button>
+    </header>
+    <!-- Mobil Açılır Menü -->
+    <nav id="mobile-menu" class="fixed top-0 left-0 w-full h-full bg-matte-black/95 z-40 flex flex-col items-center justify-center space-y-10 text-2xl font-bold text-white transition-all duration-300 opacity-0 pointer-events-none lg:hidden">
+        <a href="#services" class="hover:text-accent-gold transition" onclick="closeMobileMenu()">Hizmetler</a>
+        <a href="#about" class="hover:text-accent-gold transition" onclick="closeMobileMenu()">Hakkımızda</a>
+        <a href="#reviews" class="hover:text-accent-gold transition" onclick="closeMobileMenu()">Yorumlar</a>
+        <a href="#contact" class="hover:text-accent-gold transition" onclick="closeMobileMenu()">İletişim</a>
+        <button onclick="redirectToWhatsapp('Merhaba, kurumsal projem için fiyat almak istiyorum.'); closeMobileMenu();" class="px-6 py-3 whatsapp-btn rounded-xl text-lg shadow-lg">
+            PROJE BAŞLAT
+        </button>
+        <button onclick="closeMobileMenu()" class="absolute top-6 right-6 text-accent-gold">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+    </nav>
+
+    <!-- JavaScript ve Parallax Yönetimi -->
+    <script>
+        const whatsappNumber = '905335751220';
+        const whatsappLink = `https://wa.me/${whatsappNumber}`;
+        const sections = ['hero', 'services', 'about', 'reviews', 'contact'];
+
+        function redirectToWhatsapp(message) {
+            window.open(`${whatsappLink}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Parallax Efekti
+        window.addEventListener('scroll', function() {
+            const scrollY = window.scrollY;
+            const heroText = document.getElementById('hero-text');
+            const parallaxBg = document.getElementById('parallax-bg');
+
+            if (parallaxBg) {
+                // Background'u %40 hızında kaydır
+                parallaxBg.style.transform = `translate3d(0, ${scrollY * 0.4}px, 0)`;
+            }
+
+            if (heroText) {
+                // Metni %10 hızında kaydır
+                heroText.style.transform = `translate3d(0, ${scrollY * 0.1}px, 0)`;
+            }
+        });
+
+        // Akıcı Kaydırma (Smooth Scrolling)
+        function setupSmoothScrolling() {
+            const header = document.getElementById('main-header');
+            const headerHeight = header ? header.offsetHeight : 0; 
+            const padding = 24; 
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset; 
+                        const targetScrollPosition = offsetPosition - headerHeight - padding;
+
+                        window.scrollTo({
+                            top: targetScrollPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+        
+        // Yorum Karosel Yönetimi ve Otomatik Kaydırma
+        let autoScrollInterval;
+
+        function scrollReviews(direction) {
+            const container = document.getElementById('reviews-container');
+            if (!container) return;
+
+            const card = container.querySelector('.review-card');
+            if (!card) return;
+
+            // Kartın genişliğini ve aradaki boşluğu al
+            const cardWidth = card.offsetWidth;
+            const gap = 24; // Tailwind space-x-6'dan (24px) geliyor
+
+            // Kaydırma miktarı: Bir kart genişliği + boşluk
+            const scrollAmount = cardWidth + gap;
+
+            if (direction === 'next') {
+                // Sonuna gelindiyse başa dön
+                if (container.scrollLeft + container.clientWidth >= container.scrollWidth - gap) {
+                    container.scrollTo({ left: 0, behavior: 'smooth' });
+                } else {
+                    container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+                }
+            } else if (direction === 'prev') {
+                 // Başa gelindiyse sona dön
+                 if (container.scrollLeft === 0) {
+                     // Sona kaydır, ancak son boşluğu (w-4) hesaba kat
+                     container.scrollTo({ left: container.scrollWidth, behavior: 'smooth' });
+                 } else {
+                     container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+                 }
+            }
+        }
+
+        function startAutoScroll() {
+            // Otomatik kaydırma başlamadan önce varsa durdur
+            if (autoScrollInterval) clearInterval(autoScrollInterval);
+
+            // Her 5 saniyede bir sonraki yoruma kaydır
+            autoScrollInterval = setInterval(() => {
+                scrollReviews('next');
+            }, 5000); 
+        }
+
+        function stopAutoScroll() {
+            if (autoScrollInterval) clearInterval(autoScrollInterval);
+        }
+
+        // Sayfa yüklenince başlat
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            setupSmoothScrolling();
+            // Yorum konteynerine mouse üzerine gelindiğinde durdurma/başlatma
+            const reviewsContainer = document.getElementById('reviews-container');
+            if (reviewsContainer) {
+                reviewsContainer.addEventListener('mouseenter', stopAutoScroll);
+                reviewsContainer.addEventListener('mouseleave', startAutoScroll);
+            }
+            startAutoScroll(); // Otomatik kaydırmayı başlat
+        });
+    </script>
+
+    <!-- Header (Sabit, Sofistike Navbar - ID eklendi) -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-40 p-4 bg-matte-black/90 backdrop-blur-lg border-b border-accent-gold/20 hidden lg:block">
+        <div class="container mx-auto flex justify-between items-center px-8">
+            
+            <!-- LOGO: Yeni ikonlu, sofistike tasarım -->
+            <a href="#hero" class="flex items-center space-x-2 text-3xl font-extrabold tracking-widest text-white hover:text-accent-gold transition duration-300">
+                <i data-lucide="ruler" class="w-7 h-7 text-accent-gold"></i>
+                <span class="text-white"><span class="text-accent-gold">HÖKE</span> DEKORASYON</span>
+            </a>
+            
+            <!-- Navigasyon Linkleri -->
+            <nav class="flex space-x-10 text-lg font-medium">
+                <a href="#services" class="text-white/80 hover:text-accent-gold transition duration-300 relative group pb-1">
+                    Hizmetler
+                    <span class="absolute left-0 bottom-0 h-0.5 w-0 bg-accent-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#about" class="text-white/80 hover:text-accent-gold transition duration-300 relative group pb-1">
+                    Hakkımızda
+                    <span class="absolute left-0 bottom-0 h-0.5 w-0 bg-accent-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#reviews" class="text-white/80 hover:text-accent-gold transition duration-300 relative group pb-1">
+                    Yorumlar
+                    <span class="absolute left-0 bottom-0 h-0.5 w-0 bg-accent-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#contact" class="text-white/80 hover:text-accent-gold transition duration-300 relative group pb-1">
+                    İletişim
+                    <span class="absolute left-0 bottom-0 h-0.5 w-0 bg-accent-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+            </nav>
+
+            <!-- Pulse animasyonu eklendi -->
+            <button onclick="redirectToWhatsapp('Merhaba, projem için fiyat almak istiyorum.')" class="px-5 py-2.5 whatsapp-btn rounded-xl text-sm transition duration-300 shadow-lg animate-gold-pulse">
+                PROJE BAŞLAT
+            </button>
+        </div>
+    </header>
+
+
+    <!-- Main Content Area -->
+    <main class="relative z-10">
+
+        <!-- Arka Plan Katmanı (Yavaş Parallax - Sadece HERO'da görünecek) -->
+        <div id="parallax-bg" class="parallax-layer opacity-10" style="background-image: url('https://placehold.co/1920x3000/0a0a0a/ffffff?text=MIMARI+GRID+DESENI'); background-size: cover; background-repeat: no-repeat;"></div>
+
+
+        <!-- 1. Section: HERO - Yüksek Kontrast ve Derinlik (Yeni Başlık) -->
+        <section id="hero" class="section-base relative bg-transparent">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-12 text-center relative z-20">
+                <div id="hero-text" class="lg:w-3/4 mx-auto text-center" style="will-change: transform;">
+                    <h1 class="text-5xl sm:text-6xl lg:text-8xl font-black leading-tight mb-8 text-white/95 animate-fade-up" style="animation-delay: 0.2s;">
+                        Kaliteli İşçilik <br> <br>  <span class="text-accent-gold border-b-4 border-accent-gold pb-2">EN UYGUN FİYATA</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl max-w-4xl mx-auto mb-10 text-white/70 animate-fade-up" style="animation-delay: 0.4s;">
+                        Tadilat, sıva, elektrik ve tesisat işlerinizde; sözleşme, şeffaflık ve en uygun fiyat garantisiyle yanınızdayız. Ankara'nın en titiz ekibi.
+                    </p>
+                    <button onclick="redirectToWhatsapp('Merhaba, websiteniz üzerinden ulaşıyorum. Projem için fiyat ve keşif randevusu istiyorum.')" class="px-10 py-4 whatsapp-btn text-xl rounded-xl shadow-gold-deep animate-fade-up" style="animation-delay: 0.6s;">
+                        <i data-lucide="phone-call" class="w-6 h-6 inline-block mr-3"></i> HEMEN PROJE BAŞLATIN
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Section: HİZMETLER - Arka planı düz siyah -->
+        <section id="services" class="section-base relative bg-matte-black border-t border-white/10">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-12 relative z-20">
+                <div class="lg:w-3/4 mx-auto">
+                    <h2 class="text-5xl font-extrabold mb-12 text-accent-gold text-center animate-fade-up">UZMANLIK ALANLARIMIZ</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        
+                        <!-- Servis Kartı 1: Anahtar Teslim Tadilat - Animasyon eklendi -->
+                        <div onclick="redirectToWhatsapp('Merhaba, Anahtar Teslim Tadilat hizmetiniz hakkında bilgi ve fiyat teklifi almak istiyorum.')" 
+                            class="service-card p-8 bg-matte-black border border-white/20 rounded-xl shadow-xl transition duration-500 hover:border-accent-gold hover:shadow-gold-soft hover:scale-[1.02] animate-fade-up animate-card-glow">
+                            <i data-lucide="hard-hat" class="w-10 h-10 text-accent-gold mb-4"></i>
+                            <h3 class="text-2xl font-bold mb-3 text-white">Anahtar Teslim Tadilat</h3>
+                            <p class="text-white/70">Daire, ofis ve ticari mekanlarda A'dan Z'ye komple mimari yenileme. Tek muhatapla tüm süreç yönetimi.</p>
+                        </div>
+
+                        <!-- Servis Kartı 2: Sıva ve Boya - Animasyon eklendi -->
+                        <div onclick="redirectToWhatsapp('Merhaba, Sıva ve Boya işleri (Kusursuz Yüzey İşleri) için fiyat teklifi almak istiyorum.')" 
+                            class="service-card p-8 bg-matte-black border border-white/20 rounded-xl shadow-xl transition duration-500 hover:border-accent-gold hover:shadow-gold-soft hover:scale-[1.02] animate-fade-up animate-card-glow" style="animation-delay: 0.1s;">
+                            <i data-lucide="paint-roller" class="w-10 h-10 text-accent-gold mb-4"></i>
+                            <h3 class="text-2xl font-bold mb-3 text-white">Kusursuz Yüzey İşleri</h3>
+                            <p class="text-white/70">Alçı ve saten sıva uygulamaları ile birinci sınıf iç ve dış cephe boya işleri. Uzun ömürlü garanti.</p>
+                        </div>
+                        
+                        <!-- Servis Kartı 3: Elektrik - Animasyon eklendi -->
+                        <div onclick="redirectToWhatsapp('Merhaba, Akıllı Elektrik Tesisatı hizmetinizle ilgili bir projem var.')" 
+                            class="service-card p-8 bg-matte-black border border-white/20 rounded-xl shadow-xl transition duration-500 hover:border-accent-gold hover:shadow-gold-soft hover:scale-[1.02] animate-fade-up animate-card-glow" style="animation-delay: 0.2s;">
+                            <i data-lucide="zap" class="w-10 h-10 text-accent-gold mb-4"></i>
+                            <h3 class="text-2xl font-bold mb-3 text-white">Akıllı Elektrik Tesisatı</h3>
+                            <p class="text-white/70">Güvenlik standartlarına uygun modern elektrik altyapısı, pano değişimi ve akıllı sistem entegrasyonu.</p>
+                        </div>
+
+                        <!-- Servis Kartı 4: Tesisat - Animasyon eklendi -->
+                        <div onclick="redirectToWhatsapp('Merhaba, Garantili Sıhhi Tesisat hizmetiniz (su kaçağı/kalorifer) hakkında bilgi almak istiyorum.')" 
+                            class="service-card p-8 bg-matte-black border border-white/20 rounded-xl shadow-xl transition duration-500 hover:border-accent-gold hover:shadow-gold-soft hover:scale-[1.02] animate-fade-up animate-card-glow" style="animation-delay: 0.3s;">
+                            <i data-lucide="droplets" class="w-10 h-10 text-accent-gold mb-4"></i>
+                            <h3 class="text-2xl font-bold mb-3 text-white">Garantili Sıhhi Tesisat</h3>
+                            <p class="text-white/70">Su kaçağı tespiti, kalorifer sistemleri ve temiz/atık su hattı yenileme çözümleri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Section: HAKKIMIZDA & FİYAT SÖZÜ - Arka planı düz siyah -->
+        <section id="about" class="section-base relative bg-matte-black border-t border-white/10">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-12 relative z-20">
+                <div class="lg:w-3/4 mx-auto text-center">
+                    <span class="text-xl font-medium text-accent-gold uppercase tracking-widest block mb-4 animate-fade-up">ŞEFFAFLIK VE GÜVEN</span>
+                    <h2 class="text-5xl sm:text-6xl font-black leading-tight mb-8 text-white/95 animate-fade-up">
+                        Ankara'daki En İyi <span class="text-accent-gold">FİYAT SÖZÜMÜZ</span>
+                    </h2>
+                    <p class="text-xl md:text-2xl text-white/70 mb-10 max-w-3xl mx-auto italic animate-fade-up" style="animation-delay: 0.2s;">
+                        "Höke Dekorasyon, size sadece yüksek kaliteyi değil, aynı zamanda projenizin bütçesine en uygun rekabetçi teklifi sunmayı taahhüt eder."
+                    </p>
+                    <button onclick="redirectToWhatsapp('Fiyat sözünüz hakkında daha fazla bilgi almak istiyorum.')" class="px-8 py-3 bg-white text-matte-black font-bold rounded-lg hover:bg-accent-gold transition duration-300 hover:shadow-md animate-fade-up" style="animation-delay: 0.4s;">
+                        Şeffaf Fiyatlandırma Prensiplerimiz
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Section: YORUMLAR - Dinamik Karosel ve Butonlar -->
+        <section id="reviews" class="section-base relative bg-matte-black border-t border-white/10">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-12 relative z-20">
+                <div class="lg:w-3/4 mx-auto">
+                    <h2 class="text-5xl font-extrabold mb-12 text-accent-gold text-center animate-fade-up">MÜŞTERİ VİZYONLARI</h2>
+
+                    <!-- Karosel Çerçevesi: Butonları kapsar -->
+                    <div class="relative">
+                        
+                        <!-- Yorum Listesi: YATAY KAYDIRMA KONTROLÜ -->
+                        <div id="reviews-container" class="flex overflow-x-auto snap-x snap-mandatory space-x-6 pb-4 no-scrollbar scroll-smooth">
+                            
+                            <!-- Yorum Kartları (10 Adet) -->
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Bu, klasik bir tadilat firması değil, bir inşaat butiği. Proje yönetimi kusursuzdu. Fiyat performans inanılmaz dengeli."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Deniz Kılıç, Çankaya (Komple Tadilat)</p>
+                            </div>
+                            
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.1s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star-half" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Elektrik tesisatında kimsenin çözemediği bir sorunu profesyonelce çözdüler. Hızları ve temiz çalışmaları takdire şayan."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Murat Şahin, Eryaman (Tesisat ve Arıza)</p>
+                            </div>
+
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.2s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Sıva ve boya işlerindeki detaycılıkları beni çok etkiledi. Sanki duvarları yeniden inşa ettiler. Şiddetle tavsiye ediyorum."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Aylin Öztürk, Yenimahalle (Yüzey İşleri)</p>
+                            </div>
+                            
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.3s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Kurumsal taahhütlerine bağlı kaldılar. Fiyatta pazarlık etmeye gerek kalmadı, en başta en iyisini sundular."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Cihan Eroğlu, Gölbaşı (Ofis Tadilatı)</p>
+                            </div>
+
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.4s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star-half" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Teras izolasyonu ve tadilatı tam beklediğimiz gibi, hatta daha iyi oldu. Ekip çok disiplinli ve saygılıydı."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Selim B., Keçiören (İzolasyon)</p>
+                            </div>
+
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.5s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"En iyi fiyat garantisi sözlerini tuttular. Başka yerden aldığım tekliften bile daha uygun bir fiyata anlaştık."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Ece Yılmaz, Batıkent (Banyo Tadilatı)</p>
+                            </div>
+
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.6s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Çalışma saatlerine sadık kaldılar ve sözleşmede belirtilen teslim tarihinden önce işi bitirdiler. Çok memnun kaldık."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Kemal Duru, Bilkent (Daire İçi Yenileme)</p>
+                            </div>
+
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.7s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star-half" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Sıhhi tesisat sorunumuz vardı, hızlıca gelip kameralı sistemle tespiti yaptılar ve gereksiz kırma işlemi yapmadılar."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Ayşe T., Çukurambar (Sıhhi Tesisat)</p>
+                            </div>
+                            
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.8s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Ofisimizin elektrik altyapısını akıllı sistemlere uygun hale getirdiler. İşlerini gerçekten biliyorlar ve çözüm odaklılar."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Akın Proje A.Ş., Söğütözü (Kurumsal Elektrik)</p>
+                            </div>
+                            
+                            <div class="review-card p-6 rounded-xl transition duration-500 animate-fade-up flex-shrink-0 w-[85vw] sm:w-[45vw] lg:w-96 snap-center" style="animation-delay: 0.9s;">
+                                <div class="text-accent-gold mb-3 flex space-x-0.5"><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i><i data-lucide="star" class="w-5 h-5 fill-accent-gold"></i></div>
+                                <p class="text-white/80 italic mb-4 text-base">"Dekorasyon detaylarındaki profesyonel dokunuşları ve titizlikleri, mekanın kalitesini bir üst seviyeye taşıdı."</p>
+                                <p class="font-semibold text-sm text-accent-gold">- Burak O., Yaşamkent (Özel Dekorasyon)</p>
+                            </div>
+
+                            <!-- Sağ Kenarda Boşluk Bırakmak İçin Gizli Öğeler -->
+                            <div class="flex-shrink-0 w-4 lg:w-1/4"></div>
+
+                        </div>
+                        
+                        <!-- Kaydırma Butonları (Sadece Masaüstü ve Tablette Görünür) -->
+                        <button onclick="stopAutoScroll(); scrollReviews('prev'); startAutoScroll();" 
+                                class="absolute left-0 top-1/2 -translate-y-1/2 transform p-3 rounded-full scroll-btn hidden sm:block">
+                            <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                        </button>
+                        
+                        <button onclick="stopAutoScroll(); scrollReviews('next'); startAutoScroll();" 
+                                class="absolute right-0 top-1/2 -translate-y-1/2 transform p-3 rounded-full scroll-btn hidden sm:block">
+                            <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                        </button>
+                    </div>
+
+                    
+                    <!-- Yorumlar Sonrası Proje Başlatma CTA Bloğu -->
+                    <div class="mt-20 pt-8 flex justify-center animate-fade-up" style="animation-delay: 1s;">
+                        <div class="text-center max-w-2xl p-8 rounded-xl border border-accent-gold/50 bg-matte-black/70 shadow-gold-soft">
+                            <h3 class="text-3xl font-bold mb-4 text-white">Sizin Hikayeniz Ne Olacak?</h3>
+                            <p class="text-lg text-white/70 mb-6">Müşterilerimizin yaşadığı bu kusursuz deneyimi siz de yaşamak ister misiniz? Ankara'daki projenizi güvenle başlatmak için hemen iletişime geçin.</p>
+                            <button onclick="redirectToWhatsapp('Müşteri yorumlarınızı okudum, benzer kalitede bir proje başlatmak istiyorum.')" 
+                                class="px-8 py-4 whatsapp-btn text-xl rounded-xl shadow-gold-deep transition duration-300">
+                                <i data-lucide="pencil-ruler" class="w-6 h-6 inline-block mr-3"></i> BANA ÖZEL TEKLİF ALIN
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Yorumlar CTA Bloğu Sonu -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Section: İLETİŞİM - CTA - Arka planı düz siyah -->
+        <section id="contact" class="section-base relative bg-matte-black border-t border-white/10">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-12 relative z-20 text-center">
+                <h2 class="text-5xl sm:text-6xl font-black mb-6 text-accent-gold animate-fade-up">Dönüşüm Şimdi Başlasın.</h2>
+                <p class="text-xl md:text-2xl mb-0 font-light max-w-4xl mx-auto text-white/70 animate-fade-up" style="animation-delay: 0.2s;">
+                    Ankara'daki tadilat projeniz için bize ulaşın. Birinci sınıf hizmet, yüksek kalite ve şeffaf fiyatlandırma sözü veriyoruz.
+                </p>
+                
+                <button onclick="redirectToWhatsapp('Merhaba, websiteniz üzerinden ulaşıyorum. Ankara projem için görüşme talep ediyorum.')" class="mt-10 px-12 py-5 whatsapp-btn text-2xl rounded-xl shadow-gold-deep transition duration-500 hover:scale-[1.07] animate-fade-up">
+                    <i data-lucide="send" class="w-7 h-7 inline-block mr-4"></i> 0533 575 12 20
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Minimalist ve Yüksekliği Azaltılmış) -->
+    <footer class="bg-matte-black text-white/60 py-4 border-t border-accent-gold/20" style="margin-bottom:0;">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-12 text-center">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-2 md:space-y-0 md:space-x-8 text-sm">
+                <p>&copy; 2025 Höke Dekorasyon. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    <div id="__footer-fix"></div>
+    <!-- Sabit Sağ Alt WhatsApp Butonu -->
+    <button onclick="redirectToWhatsapp('Merhaba, sitenizden size ulaşıyorum. Bir proje için bilgi almak istiyorum.')" 
+            class="fixed bottom-4 right-4 z-50 p-4 rounded-full floating-whatsapp-btn transition duration-300 hover:scale-110" 
+            title="WhatsApp ile Hoke Dekorasyon'a Ulaşın" style="margin-bottom:0;">
+        <i data-lucide="message-square" class="w-8 h-8 text-accent-gold"></i>
+    </button>
+
+    <!-- Lucide Icons başlatma ve mobil menü script -->
+    <script>
+        lucide.createIcons();
+
+        // Mobil Menü Aç/Kapat
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        function openMobileMenu() {
+            mobileMenu.classList.add('opacity-100');
+            mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
+            mobileMenu.classList.add('pointer-events-auto');
+        }
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
+            mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+        }
+        if (mobileMenuToggle) {
+            mobileMenuToggle.addEventListener('click', openMobileMenu);
+        }
+        // Menüden bir linke tıklanınca menüyü kapat
+        window.closeMobileMenu = closeMobileMenu;
+    </script>
+</body>
+</html>
